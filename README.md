@@ -137,6 +137,7 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 ## United Kingdom
 
 * [The Information Commissioner's Office guide to Data Protection](https://ico.org.uk/for-organisations/guide-to-data-protection/) - This guide is for data protection officers and others who have day-to-day responsibility for data protection. It is aimed at small and medium-sized organisations, but it may be useful for larger organisations too.
+* [UK AI law for businesses: what to do now](https://aiagents.org.uk/uk-ai-law-for-businesses/) - Plain-English guide to how existing UK law and regulators apply to AI, with a checklist by use case, enforcement examples and a comparison with the EU AI Act. Independent; checked 8 November 2026.
 * [UK Data Protection Act of 2018](http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted) - The DPA 2018 enacts the GDPR into UK Law, however in doing so has included various "derogations" as permitted by the GDPR, resulting in some key differenced (which although small are not of insignificance impact and may have a greater impact after Brexit).
 * [UK's AI regulation: a pro-innovation approach](https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach) - This white paper details the UK's plans for implementing a pro-innovation approach to AI regulation.
 
