@@ -31,10 +31,12 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 
 | | | | |
 |-|-|-|-|
-|[Austria 🇦🇹](#austria)|[Brazil 🇧🇷](#brazil)|[Canada 🇨🇦](#canada)|[China 🇨🇳](#china)|
-|[Dubai 🇦🇪](#dubai)|[European Union 🇪🇺](#european-union)|[India 🇮🇳](#india)|[Ireland 🇮🇪](#ireland)|
-|[Israel 🇮🇱](#israel)|[Mexico 🇲🇽](#mexico)|[Singapore 🇸🇬](#singapore)|[Switzerland 🇨🇭](#switzerland)|
-|[United Arab Emirates 🇦🇪](#united-arab-emirates)|[United Kingdom 🇬🇧](#united-kingdom)|[United States of America 🇺🇸](#united-states-of-america)|
+|[African Union 🌍](#african-union)|[Austria 🇦🇹](#austria)|[Brazil 🇧🇷](#brazil)|[Canada 🇨🇦](#canada)|
+|[China 🇨🇳](#china)|[Dubai 🇦🇪](#dubai)|[Egypt 🇪🇬](#egypt)|[European Union 🇪🇺](#european-union)|
+|[India 🇮🇳](#india)|[Ireland 🇮🇪](#ireland)|[Israel 🇮🇱](#israel)|[Kenya 🇰🇪](#kenya)|
+|[Mexico 🇲🇽](#mexico)|[Nigeria 🇳🇬](#nigeria)|[Rwanda 🇷🇼](#rwanda)|[Singapore 🇸🇬](#singapore)|
+|[South Africa 🇿🇦](#south-africa)|[Switzerland 🇨🇭](#switzerland)|[United Arab Emirates 🇦🇪](#united-arab-emirates)|[United Kingdom 🇬🇧](#united-kingdom)|
+|[United States of America 🇺🇸](#united-states-of-america)|[Zimbabwe 🇿🇼](#zimbabwe)|
 
 ### Other Sections
 
@@ -58,6 +60,12 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 
 
 # Regulation and Policy
+
+## African Union
+
+* [ACHPR Resolution 473 on Human Rights and Artificial Intelligence](https://achpr.au.int/index.php/en/adopted-resolutions/473-resolution-need-undertake-study-human-and-peoples-rights-and-art-1) - Resolution of the African Commission on Human and Peoples' Rights, adopted on 25 February 2021, committing the Commission to study how AI, robotics and other new technologies affect human rights in Africa. It calls on African states to keep these technologies under meaningful human control.
+* [African Union Convention on Cyber Security and Personal Data Protection (Malabo Convention)](https://au.int/en/treaties/african-union-convention-cyber-security-and-personal-data-protection) - Adopted in Malabo on 27 June 2014 and in force since 8 June 2023 for the states that have ratified it. It covers electronic transactions, personal data and cybersecurity. Article 14(5) says a person shall not be subject to a decision with legal or significant effects based solely on automated processing of data meant to evaluate them.
+* [Continental Artificial Intelligence Strategy](https://au.int/en/documents/20240809/continental-artificial-intelligence-strategy) - The African Union's strategy for AI, endorsed by the AU Executive Council in Accra in July 2024. It gives member states a common reference for national AI strategies, governance and regulation, and for building the data, infrastructure and skills Africa needs to use AI on its own terms.
 
 ## Austria
 
@@ -86,6 +94,10 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 ## Dubai
 
 * [Smart Dubai Artificial Intelligence Principles and Ethics - Ethical AI Toolkit](https://www.smartdubai.ae/initiatives/ai-principles-ethics) - created to provide practical help across a city ecosystem. It supports industry, academia and individuals in understanding how AI systems can be used responsibly. It consists of principles and guidelines, and a self-assessment tool for developers to assess their platforms.
+
+## Egypt
+
+* [Egypt National Artificial Intelligence Strategy, Second Edition (2025-2030)](https://ai.gov.eg/SynchedFiles/en/Resources/AIstrategy%20English%2016-1-2025-1.pdf) - Published by Egypt's National Council for Artificial Intelligence in January 2025, updating the country's 2021 strategy. It is built on six pillars: governance, technology, data, infrastructure, ecosystem and talent.
 
 ## European Union
 
@@ -117,14 +129,32 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 
 * [The principles of the policy for the responsible development of the field of AI](https://www.gov.il/en/pages/most-news20221117) - The draft policy for regulation and ethics in the field of artificial intelligence, with an emphasis on "responsible innovation", is intended to ensure the advancement of the industry while safeguarding the public interest
 
+## Kenya
+
+* [Data Protection Act, 2019](https://www.odpc.go.ke/wp-content/uploads/2024/02/TheDataProtectionAct__No24of2019.pdf) - Kenya's data protection law, in force since 25 November 2019 and enforced by the Office of the Data Protection Commissioner. Section 35 gives people the right not to be subject to a decision based solely on automated processing, including profiling, where it has legal or similarly significant effects.
+* [Kenya Artificial Intelligence Strategy 2025-2030](https://ict.go.ke/sites/default/files/2025-03/Kenya%20AI%20Strategy%202025%20-%202030.pdf) - Launched in March 2025 by the Ministry of Information, Communications and the Digital Economy. It sets out how Kenya plans to build AI infrastructure, data and skills, and how AI should be governed.
+
 ## Mexico
 
 * [Artificial Intelligence National Agenda Proposal for Mexico](https://www.ania.org.mx/_files/ugd/447d95_c7e6ebee6cf44b38a0d386cc9534f6e5.pdf) - Recommendations for multi-faceted commitment to guide the development and use of artificial intelligence in Mexico in an ethical and responsible manner.
+
+## Nigeria
+
+* [National Artificial Intelligence Strategy](https://ncair.nitda.gov.ng/wp-content/uploads/2025/09/National-Artificial-Intelligence-Strategy-19092025.pdf) - Nigeria's national AI strategy, published in September 2025 by the Federal Ministry of Communications, Innovation and Digital Economy. It describes itself as a living document, to be revised as the technology and the country's needs change.
+* [Nigeria Data Protection Act, 2023](https://ncc.gov.ng/media/801/view) - Signed into law on 12 June 2023, it set up the Nigeria Data Protection Commission. Section 37 gives people the right not to be subject to a decision based solely on automated processing, including profiling, where it has legal or similarly significant effects.
+
+## Rwanda
+
+* [The National Artificial Intelligence Policy](https://www.minict.gov.rw/fileadmin/user_upload/minict_user_upload/Documents/Artificial_Intelligence_Policy__1_.pdf) - Rwanda's AI policy, adopted in 2023 and developed by the Ministry of ICT and Innovation with the Rwanda Utilities Regulatory Authority. Its stated aim is for Rwanda to become a centre for AI research and innovation, and it sets out six policy areas with recommendations for each.
 
 ## Singapore
 
 * [Data Protection Act 2012](https://sso.agc.gov.sg/Act/PDPA2012) - The Personal Data Protection Act 2012 (the "Act") sets out the law on data protection in Singapore. Apart from establishing a general data protection regime, the Act also regulates telemarketing practices.
 * [Protection from Online Falsehoods and Manipulation Act 2019](https://sso.agc.gov.sg/Acts-Supp/18-2019/Published/20190625?DocDate=20190625) - An act to prevent the electronic communication in Singapore of false statements of fact, to suppress support for and counteract the effects of such communication, to safeguard against the use of online accounts for such communication and for information manipulation, to enable measures to be taken to enhance transparency of online political advertisements and for related matters.
+
+## South Africa
+
+* [Protection of Personal Information Act, 2013 (POPIA)](https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf) - South Africa's data protection law (Act 4 of 2013), enforced by the Information Regulator. Section 71 says a person may not be subject to a decision with legal consequences, or that affects them substantially, based solely on automated processing that profiles them, for example their creditworthiness, performance at work, health or conduct.
 
 ## Switzerland
 
@@ -156,6 +186,10 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 * [State AI Laws Tracker](https://aiagentsearch.ai/state-ai-laws-tracker.html) - Free table of U.S. state AI laws in force or enacted (hiring and employment, chatbots and AI disclosure, health care and insurance, voice and likeness, and privacy laws with automated decision-making rules), setting out for each law who it covers and what a business deploying AI must do, with every row linked to its official source and re-checked monthly, by AIAgentSearch.ai. Not legal advice.
 * [The White House Executive Order in AI](https://www.whitehouse.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/) - The USA Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence
 * [U.S. AI Policy Tracker (USASI)](https://unitedstatesofamericasuperintelligence.com/policy/) - Independent tracker of 30 U.S. federal AI laws, executive orders, OMB memoranda, standards, and plans, newest first. Each entry summarizes what the document says in its own terms, gives its current status (in effect, revoked, or superseded) from official sources, and links to the official text.
+
+## Zimbabwe
+
+* [Zimbabwe National Artificial Intelligence Strategy 2026-2030](https://zimaistrategy.net/documents/zimbabwe-national-ai-strategy.pdf) - Zimbabwe's national AI strategy, launched in Harare on 13 March 2026. The Ministry of ICT, Postal and Courier Services leads it, and it runs to 2030.
 
 # High Level Frameworks and Principles
 
