@@ -93,7 +93,7 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 
 ## Dubai
 
-* [Smart Dubai Artificial Intelligence Principles and Ethics - Ethical AI Toolkit](https://www.smartdubai.ae/initiatives/ai-principles-ethics) - created to provide practical help across a city ecosystem. It supports industry, academia and individuals in understanding how AI systems can be used responsibly. It consists of principles and guidelines, and a self-assessment tool for developers to assess their platforms.
+* [Smart Dubai Artificial Intelligence Principles and Ethics - Ethical AI Toolkit](https://www.digitaldubai.ae/docs/default-source/ai-principles-resources/ai-ethics.pdf) - created to provide practical help across a city ecosystem. It supports industry, academia and individuals in understanding how AI systems can be used responsibly. It consists of principles and guidelines, and a self-assessment tool for developers to assess their platforms.
 
 ## Egypt
 
