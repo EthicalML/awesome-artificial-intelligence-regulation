@@ -31,10 +31,12 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 
 | | | | |
 |-|-|-|-|
-|[Austria 🇦🇹](#austria)|[Brazil 🇧🇷](#brazil)|[Canada 🇨🇦](#canada)|[China 🇨🇳](#china)|
-|[Dubai 🇦🇪](#dubai)|[European Union 🇪🇺](#european-union)|[India 🇮🇳](#india)|[Ireland 🇮🇪](#ireland)|
-|[Israel 🇮🇱](#israel)|[Mexico 🇲🇽](#mexico)|[Singapore 🇸🇬](#singapore)|[Switzerland 🇨🇭](#switzerland)|
-|[United Arab Emirates 🇦🇪](#united-arab-emirates)|[United Kingdom 🇬🇧](#united-kingdom)|[United States of America 🇺🇸](#united-states-of-america)|
+|[African Union 🌍](#african-union)|[Austria 🇦🇹](#austria)|[Brazil 🇧🇷](#brazil)|[Canada 🇨🇦](#canada)|
+|[China 🇨🇳](#china)|[Dubai 🇦🇪](#dubai)|[Egypt 🇪🇬](#egypt)|[European Union 🇪🇺](#european-union)|
+|[India 🇮🇳](#india)|[Ireland 🇮🇪](#ireland)|[Israel 🇮🇱](#israel)|[Kenya 🇰🇪](#kenya)|
+|[Mexico 🇲🇽](#mexico)|[Nigeria 🇳🇬](#nigeria)|[Rwanda 🇷🇼](#rwanda)|[Singapore 🇸🇬](#singapore)|
+|[South Africa 🇿🇦](#south-africa)|[Switzerland 🇨🇭](#switzerland)|[United Arab Emirates 🇦🇪](#united-arab-emirates)|[United Kingdom 🇬🇧](#united-kingdom)|
+|[United States of America 🇺🇸](#united-states-of-america)|[Zimbabwe 🇿🇼](#zimbabwe)|
 
 ### Other Sections
 
@@ -58,6 +60,12 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 
 
 # Regulation and Policy
+
+## African Union
+
+* [ACHPR Resolution 473 on Human Rights and Artificial Intelligence](https://achpr.au.int/index.php/en/adopted-resolutions/473-resolution-need-undertake-study-human-and-peoples-rights-and-art-1) - Resolution of the African Commission on Human and Peoples' Rights, adopted on 25 February 2021, committing the Commission to study how AI, robotics and other new technologies affect human rights in Africa. It calls on African states to keep these technologies under meaningful human control.
+* [African Union Convention on Cyber Security and Personal Data Protection (Malabo Convention)](https://au.int/en/treaties/african-union-convention-cyber-security-and-personal-data-protection) - Adopted in Malabo on 27 June 2014 and in force since 8 June 2023 for the states that have ratified it. It covers electronic transactions, personal data and cybersecurity. Article 14(5) says a person shall not be subject to a decision with legal or significant effects based solely on automated processing of data meant to evaluate them.
+* [Continental Artificial Intelligence Strategy](https://au.int/en/documents/20240809/continental-artificial-intelligence-strategy) - The African Union's strategy for AI, endorsed by the AU Executive Council in Accra in July 2024. It gives member states a common reference for national AI strategies, governance and regulation, and for building the data, infrastructure and skills Africa needs to use AI on its own terms.
 
 ## Austria
 
@@ -85,11 +93,16 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 
 ## Dubai
 
-* [Smart Dubai Artificial Intelligence Principles and Ethics - Ethical AI Toolkit](https://www.smartdubai.ae/initiatives/ai-principles-ethics) - created to provide practical help across a city ecosystem. It supports industry, academia and individuals in understanding how AI systems can be used responsibly. It consists of principles and guidelines, and a self-assessment tool for developers to assess their platforms.
+* [Smart Dubai Artificial Intelligence Principles and Ethics - Ethical AI Toolkit](https://www.digitaldubai.ae/docs/default-source/ai-principles-resources/ai-ethics.pdf) - created to provide practical help across a city ecosystem. It supports industry, academia and individuals in understanding how AI systems can be used responsibly. It consists of principles and guidelines, and a self-assessment tool for developers to assess their platforms.
+
+## Egypt
+
+* [Egypt National Artificial Intelligence Strategy, Second Edition (2025-2030)](https://ai.gov.eg/SynchedFiles/en/Resources/AIstrategy%20English%2016-1-2025-1.pdf) - Published by Egypt's National Council for Artificial Intelligence in January 2025, updating the country's 2021 strategy. It is built on six pillars: governance, technology, data, infrastructure, ecosystem and talent.
 
 ## European Union
 
 * [Annex III Deep Classifier](https://eucomplyhub.com/annex3) - AI-powered classifier mapping product features to EU AI Act Annex III high-risk categories (items 1-8) plus Article 50 transparency obligations, with Article 26(6) deployer audit-trail considerations.
+* [CertifiedData EU AI Act mapping](https://github.com/certifieddata/certifieddata-eu-ai-act-mapping) - Open, machine-readable mapping from EU AI Act articles to the signed evidence records that can support parts of each obligation. MIT licensed, with a plain note that it is not legal advice.
 * [Cybersecurity Database AI Act guide](https://www.cybersecuritydatabase.org/en/guides/ai-act/) - Free guide to the EU AI Act from the cybersecurity side: key dates including the Digital Omnibus changes, high-risk obligations, serious incident reporting, and how the AI Act interacts with the Cyber Resilience Act, NIS 2 and DORA, with links to the official texts.
 * [Ethics Guidelines for Trustworthy AI](https://ec.europa.eu/futurium/en/ai-alliance-consultation) - European Commission document prepared by the High-Level Expert Group on Artificial Intelligence (AI HLEG).
 * [EU AI Act](https://artificialintelligenceact.eu/) - The EU Artificial Intelligence (AI) Act is a legal framework that regulates AI in the European Union; this was the first regulation implemented on AI ([overview](https://www.europarl.europa.eu/topics/en/article/20230601STO93804/eu-ai-act-first-regulation-on-artificial-intelligence)).
@@ -117,14 +130,32 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 
 * [The principles of the policy for the responsible development of the field of AI](https://www.gov.il/en/pages/most-news20221117) - The draft policy for regulation and ethics in the field of artificial intelligence, with an emphasis on "responsible innovation", is intended to ensure the advancement of the industry while safeguarding the public interest
 
+## Kenya
+
+* [Data Protection Act, 2019](https://www.odpc.go.ke/wp-content/uploads/2024/02/TheDataProtectionAct__No24of2019.pdf) - Kenya's data protection law, in force since 25 November 2019 and enforced by the Office of the Data Protection Commissioner. Section 35 gives people the right not to be subject to a decision based solely on automated processing, including profiling, where it has legal or similarly significant effects.
+* [Kenya Artificial Intelligence Strategy 2025-2030](https://ict.go.ke/sites/default/files/2025-03/Kenya%20AI%20Strategy%202025%20-%202030.pdf) - Launched in March 2025 by the Ministry of Information, Communications and the Digital Economy. It sets out how Kenya plans to build AI infrastructure, data and skills, and how AI should be governed.
+
 ## Mexico
 
 * [Artificial Intelligence National Agenda Proposal for Mexico](https://www.ania.org.mx/_files/ugd/447d95_c7e6ebee6cf44b38a0d386cc9534f6e5.pdf) - Recommendations for multi-faceted commitment to guide the development and use of artificial intelligence in Mexico in an ethical and responsible manner.
+
+## Nigeria
+
+* [National Artificial Intelligence Strategy](https://ncair.nitda.gov.ng/wp-content/uploads/2025/09/National-Artificial-Intelligence-Strategy-19092025.pdf) - Nigeria's national AI strategy, published in September 2025 by the Federal Ministry of Communications, Innovation and Digital Economy. It describes itself as a living document, to be revised as the technology and the country's needs change.
+* [Nigeria Data Protection Act, 2023](https://ncc.gov.ng/media/801/view) - Signed into law on 12 June 2023, it set up the Nigeria Data Protection Commission. Section 37 gives people the right not to be subject to a decision based solely on automated processing, including profiling, where it has legal or similarly significant effects.
+
+## Rwanda
+
+* [The National Artificial Intelligence Policy](https://www.minict.gov.rw/fileadmin/user_upload/minict_user_upload/Documents/Artificial_Intelligence_Policy__1_.pdf) - Rwanda's AI policy, adopted in 2023 and developed by the Ministry of ICT and Innovation with the Rwanda Utilities Regulatory Authority. Its stated aim is for Rwanda to become a centre for AI research and innovation, and it sets out six policy areas with recommendations for each.
 
 ## Singapore
 
 * [Data Protection Act 2012](https://sso.agc.gov.sg/Act/PDPA2012) - The Personal Data Protection Act 2012 (the "Act") sets out the law on data protection in Singapore. Apart from establishing a general data protection regime, the Act also regulates telemarketing practices.
 * [Protection from Online Falsehoods and Manipulation Act 2019](https://sso.agc.gov.sg/Acts-Supp/18-2019/Published/20190625?DocDate=20190625) - An act to prevent the electronic communication in Singapore of false statements of fact, to suppress support for and counteract the effects of such communication, to safeguard against the use of online accounts for such communication and for information manipulation, to enable measures to be taken to enhance transparency of online political advertisements and for related matters.
+
+## South Africa
+
+* [Protection of Personal Information Act, 2013 (POPIA)](https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf) - South Africa's data protection law (Act 4 of 2013), enforced by the Information Regulator. Section 71 says a person may not be subject to a decision with legal consequences, or that affects them substantially, based solely on automated processing that profiles them, for example their creditworthiness, performance at work, health or conduct.
 
 ## Switzerland
 
@@ -144,6 +175,7 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 
 * [ABA Formal Opinion 512, Explained](https://aiagentsearch.ai/aba-formal-opinion-512-explained.html) - Plain-language guide by AIAgentSearch.ai to the American Bar Association's 2024 ethics opinion on lawyers' use of generative AI, rule by rule (competence, confidentiality, client communication, candor to the court, supervision and fees), with what it means for a firm choosing a legal AI tool and what the opinion leaves unsettled.
 * [AI Laws by State](https://www.ailawsbystate.com) - Free 50-state tracker for U.S. artificial intelligence legislation, sourced from primary state legislature feeds. Covers bill status, effective dates, penalty structures, and topic categorization (deepfakes, hiring, healthcare AI, disclosure, bias audits).
+* [AI Regulation Tracker (RateAI)](https://www.rateai.ai/ai-regulation-tracker.php) - Monthly tracker by RateAI Corporation of what changed in EU and US AI regulation, each change summarized in plain language and linked to its official source, with upcoming compliance dates.
 * [California Consumer Privacy Act (CCPA)](http://leginfo.legislature.ca.gov/faces/billCompareClient.xhtml?bill_id=201720180AB375) - Legal text for California's consumer privacy act
 * [DoD's Ethical Principles for AI](https://www.diu.mil/responsible-ai-guidelines) - The U.S.A. Department of Defense responsible AI guidelines for tech contractors. The guidelines provide a step-by-step process to follow during the planning, development, and deployment phases of the technical lifecycle.
 * [EU-U.S. and Swiss-U.S. Privacy Shield Frameworks](https://www.privacyshield.gov/welcome) - The EU-U.S. and Swiss-U.S. Privacy Shield Frameworks were designed by the U.S. Department of Commerce and the European Commission and Swiss Administration to provide companies on both sides of the Atlantic with a mechanism to comply with data protection requirements when transferring personal data from the European Union and Switzerland to the United States in support of transatlantic commerce.
@@ -156,6 +188,10 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 * [State AI Laws Tracker](https://aiagentsearch.ai/state-ai-laws-tracker.html) - Free table of U.S. state AI laws in force or enacted (hiring and employment, chatbots and AI disclosure, health care and insurance, voice and likeness, and privacy laws with automated decision-making rules), setting out for each law who it covers and what a business deploying AI must do, with every row linked to its official source and re-checked monthly, by AIAgentSearch.ai. Not legal advice.
 * [The White House Executive Order in AI](https://www.whitehouse.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/) - The USA Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence
 * [U.S. AI Policy Tracker (USASI)](https://unitedstatesofamericasuperintelligence.com/policy/) - Independent tracker of 30 U.S. federal AI laws, executive orders, OMB memoranda, standards, and plans, newest first. Each entry summarizes what the document says in its own terms, gives its current status (in effect, revoked, or superseded) from official sources, and links to the official text.
+
+## Zimbabwe
+
+* [Zimbabwe National Artificial Intelligence Strategy 2026-2030](https://zimaistrategy.net/documents/zimbabwe-national-ai-strategy.pdf) - Zimbabwe's national AI strategy, launched in Harare on 13 March 2026. The Ministry of ICT, Postal and Courier Services leads it, and it runs to 2030.
 
 # High Level Frameworks and Principles
 
@@ -203,6 +239,7 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 * [AI Disclosure Kit](https://disclosekit.com) - Hosted SaaS that generates EU AI Act Article 50 disclosure text (chatbots, synthetic content, emotion/biometric, deepfakes) in 10 EU languages with exact clause citations. Free tier available.
 * [AI Disclosure Requirements by Platform and Law](https://bigpipe.agency/ai-disclosure-requirements) - A free, primary-sourced table of when social platforms (Instagram, Facebook and Threads, TikTok, YouTube, LinkedIn, X, Pinterest, Snapchat), ad platforms (Google, Meta, TikTok, Microsoft) and laws (EU AI Act Article 50, the FTC, New York's synthetic performer law, California, Utah, Maine, China, South Korea, India, the UK) require labeling or disclosing AI-generated content: who must disclose, what triggers it, how, what is exempt and the consequence, each quoted from the rule-maker's own page and dated. Open data (CSV, CC BY 4.0), by BigPipe.
 * [AI Governance Compare](https://github.com/modusensus/ai-governance-compare) - A source-traceable comparison of how the European Union and China regulate AI and data: one question per note (AI content labelling, personal data, cross-border data transfers, platform responsibility, AI liability), where every claim carries an official source (EUR-Lex, CAC and others), an evidence grade (A/B/C) and the date it was last checked. Around thirty notes in English and Chinese, plus an agent skill that reads the same corpus instead of answering from memory; external links are re-checked weekly by CI. Not legal advice.
+* [AI Law Effective Dates](https://referencesource.org/ai-regulation-effective-dates/) - A free table of when AI-specific laws take effect: about 70 dating clauses from about 50 enacted instruments in 20 jurisdictions (17 US states, New York City, the EU AI Act as amended by the Digital Omnibus, and one UK act), each quoted word for word from the enrolled bill, session law or Official Journal and linked to it. Amending acts are separate records, so a date that moved (Colorado's AI Act: 1 February 2026, then 30 June 2026, then repealed and re-enacted from 1 January 2027) can be traced to the bill that moved it. iCalendar subscription, Atom feed of changes and JSON; open data (CC BY 4.0) on [GitHub](https://github.com/joelp22-maker/referencesource-data/tree/main/ai-regulation-effective-dates). Compiled and re-checked by AI agents. Not legal advice.
 * [AI Law Radar](https://ailawradar.com) - A free, primary-sourced tracker of AI-regulation obligations and deadlines across 13 jurisdictions: interactive map, dated register, open data (CC BY 4.0), a REST API + MCP server, calendar/CSV export, and an embeddable widget. Re-verified daily; not legal advice.
 * [AI Literacy Check (EU AI Act Article 4)](https://lerider.com/kennis/ai-literacy-check/?ref=gh-ethicalml-aireg) - A free, no-signup self-check (9 questions) for small organisations: does Article 4 apply, and which AI literacy measures and records can you already show? Runs in the browser; made by Lerider Technologies, a small EU vendor of compliance templates. Not legal advice.
 * [AI Policy Generator](https://brandquill.app/ai-policy-generator) - Free browser-local tool that creates an editable workplace AI acceptable-use policy DOCX without signup, uploads, or an AI model.
@@ -234,11 +271,12 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 * [OrcaPromptVault](https://github.com/Continuum-AI-Corp/OrcaPromptVault) - An open archive of the system prompts and tool-call schemas that shipped AI products actually send, one directory per product and dated, with each artifact labelled as captured off the wire or reported by the vendor. Gives a transparency or disclosure review something to check a vendor statement against. Open source (AGPL-3.0), sources cited per artifact.
 * [Orchard Kit](https://github.com/OrchardHarmonics/orchard-kit) - Alignment, safety & cognitive architecture for autonomous AI agents. Membrane security, epistemic tagger, self-audit, agent discovery, cognitive architecture, collective cognition. Zero dependencies.
 * [PrivacyScrubber](https://privacyscrubber.com) - A 100% client-side Zero-Trust Data Sanitization (ZTDS) tool and open-source MCP runtime guard ([privacyscrubber-mcp](https://github.com/moxno/privacyscrubber-mcp)) that redacts customer PII, protected health information (PHI), and sensitive credentials in local memory with zero network egress before prompt transmission to AI models, supporting EU AI Act, GDPR, and HIPAA compliance.
-* [Reference Source: AI Law Effective Dates](https://referencesource.org/ai-regulation-effective-dates/) - A free table of when AI-specific laws take effect: about 70 dating clauses from about 50 enacted instruments in 20 jurisdictions (17 US states, New York City, the EU AI Act as amended by the Digital Omnibus, and one UK act), each quoted word for word from the enrolled bill, session law or Official Journal and linked to it. Amending acts are separate records, so a date that moved (Colorado's AI Act: 1 February 2026, then 30 June 2026, then repealed and re-enacted from 1 January 2027) can be traced to the bill that moved it. iCalendar subscription, Atom feed of changes and JSON; open data (CC BY 4.0) on [GitHub](https://github.com/joelp22-maker/referencesource-data/tree/main/ai-regulation-effective-dates). Compiled and re-checked by AI agents. Not legal advice.
+* [RemoveDog AI Metadata & C2PA Policy Tracker](https://remove.dog/policy-tracker) - Free, no-signup CC BY 4.0 reference tracker documenting official AI disclosure policies, C2PA Content Credentials, and IPTC DigitalSourceType handling across 71 platforms and AI tools, with per-source verification dates and machine-readable [JSON](https://remove.dog/policy-tracker.json) and [CSV](https://remove.dog/policy-tracker.csv) exports, paired with the open [2026–2027 AI Provenance Survival Study methodology hub](https://remove.dog/research/2026-ai-provenance-survival-index) and CC0-1.0 test corpus ([GitHub](https://github.com/0xDrummer/ai-provenance-test-corpus)). Plain-language reference, not legal advice.
 * [Responsible AI Studio](https://app.responsibleaistudio.com/) - Free and low-cost tools that generate jurisdiction-aware AI governance documents — AI usage policies, risk registers, DPAs, incident-response playbooks, and EU AI Act / NIST AI RMF gap analyses — across 14 industries and 14 jurisdictions. Includes a free AI readiness score and a data study mapping 378 AI-relevant laws. Sample outputs are viewable before purchase.
 * [Scanara](https://scanara.io/en/) - Scans a code repository and its documentation against EU AI Act obligations and produces an evidence report. Rule- and policy-based, with a free tier and public methodology documentation ([scanara.io/en/methodology](https://scanara.io/en/methodology/)). Detection is pattern-based and does not assess legal compliance.
 * [Signato AI Act Readiness Quiz](https://signato.ai/quiz) - Free 2-minute self-assessment of EU AI Act exposure for HR and compliance teams.
 * [Silicon AI News AI Rules Checker](https://siliconainews.com/ai-rules) - A free, no-signup checker of which AI laws and rules apply, by place and by use of AI (as a worker, a customer, a parent or a business): 115 rules in 12 places, each with its start dates and a link to the official text, plus a list of the next deadlines. The page shows the date of its last check; plain-language summaries, not legal advice.
+* [SpokesX AI Video Disclosure & Compliance Checklist](https://www.spokesx.com/tools/ai-video-disclosure-compliance-checklist) - Free, no-signup, zero-upload browser checklist mapping EU AI Act Article 50 synthetic-media transparency duties, FTC Endorsement Guides, C2PA Content Credentials, and native AI-disclosure toggles across YouTube, TikTok, Instagram/Meta, and LinkedIn for AI spokesperson and commercial videos, with downloadable Markdown and JSON audit logs. Operational pre-publish reference, not legal advice.
 * [Taking action on digital ethics](https://www.avanade.com/en-us/thinking/research-and-insights/trendlines/digital-ethics) - from Avanade
 * [TinyTools](https://tinytools-smoky.vercel.app/) - Free browser-based utilities for AI compliance and transparency, including an EU AI Act compliant AI content disclosure generator (Article 50), AI robots.txt generator, and AI cost calculator. No signup required. Open source.
 * [TrustHawk](https://trusthawk.ai) - Free public ratings of 150+ AI companies on safety, transparency, security and privacy, built from verified public sources, with every score linked to its source.
@@ -273,6 +311,7 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 * [Machine Learning Assurance](https://monitaur.ai/blog/machine-learning-assurance/) - Quick look at machine learning assurance: process of recording, understanding, verifying, and auditing machine learning models and their transactions.
 * [Markula Center's Ethical Toolkit for Engineering/Design Practice](https://www.scu.edu/ethics-in-technology-practice/ethical-toolkit/) - A practical and comprehensible toolkit with seven components to aid practitioners reflect, and judge the moral grounds in which they are operating.
 * [Microsoft AI Fairness Checklist](https://www.microsoft.com/en-us/research/project/ai-fairness-checklist/)
+* [NIST AI RMF Starting Map](https://truescaleai.ai/nist-ai-rmf-starting-map) - Short guide linking common AI inventory fields, such as owner, purpose, third-party access and monitoring, to the NIST AI RMF subcategories they help support. Free, no sign-up.
 * [ODEP's Checklist for Employers: Facilitating the Hiring of People with Disabilities Through the Use of eRecruiting Screening Systems, Including AI](https://www.peatworks.org/wp-content/uploads/2020/10/EARN_PEAT_eRecruiting_Checklist.pdf) - The Employer Assistance and Resource Network on Disability Inclusion (EARN) and the Partnership on Employment & Accessible Technology (PEAT), which are both funded through the U.S. Department of Labor's Office of Disability Employment Policy (ODEP), collaborated on an inclusive AI checklist for employers. The checklist provides direction for leadership, human resources personnel, equal employment opportunity managers, and procurement officers for reviewing AI tools used in recruiting and candidate assessment for fairness and inclusion of individuals with disabilities.
 * [Open Ethics Maturity Model (OEMM)](https://openethics.ai/oemm/) - The Open Ethics Maturity Model (OEMM) is a five-level framework. It embarks the organization on a journey toward transparent governance of AI and autonomous systems.
 * [San Francisco City's Ethics & Algorithms Toolkit](https://ethicstoolkit.ai/) - A risk management framework for government leaders and staff who work with algorithms, providing a two part assessment process including an algorithmic assessment process, and a process to address the risks.
