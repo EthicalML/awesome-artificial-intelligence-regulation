@@ -44,6 +44,7 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 |-|-|-|
 |[🔍 High Level Frameworks & Principles](#high-level-frameworks-and-principles) |[📜 Industry standards initiatives](#industry-standards-initiatives)| [🔨 Interactive & Practical Tools](#interactive-and-practical-tools)|
 |[📚 Online Courses](#online-courses-and-learning-resources)|[🔏 Processes & Checklists](#processes-and-checklists)|[🤖 Research and Industry Newsletters](#research-and-industry-newsletters)|
+| [IPtorch](https://iptorch.com/mechanical-prior-art-search) | Pay-per-run US and EP mechanical patent prior-art search and claim charts | Free MCP / Pay-per-run |
 
 ## Other relevant resources
 
