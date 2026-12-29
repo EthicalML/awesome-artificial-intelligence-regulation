@@ -163,6 +163,7 @@ This repository aims to simplify this by mapping the ecosystem of guidelines, pr
 
 ## United Arab Emirates
 
+* [UAE AI law 2026: binding for government, not for companies](https://jaggedmap.com/explainers/uae-ai-law-explained) - Plain-English explainer of the December 2026 Federal Decree-Law on AI use by federal entities, covering scope, human oversight, disclosure duties and the rules that still apply to private companies.
 * [UAE National Strategy for AI](https://ai.gov.ae/wp-content/uploads/2021/07/UAE-National-Strategy-for-Artificial-Intelligence-2031.pdf) - This paper outlines the UAE's ambitions to become a fast adopter of emerging AI technologies across Government, as well as attract top AI talent to experiment with new technologies and work in a sophisticated, secure ecosystem to solve complex problems.
 
 ## United Kingdom
